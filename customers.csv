@@ -1,0 +1,501 @@
+customer_id,customer_type,country_risk,product,channel,pep,adverse_media,source_of_funds,sanctions_match
+C0001,Company,Low,Savings,Branch,No,None,Unclear,No
+C0002,Salaried,Low,Savings,Online,No,None,Verified,No
+C0003,Salaried,Medium,Trade finance,Branch,No,None,Verified,No
+C0004,Trust / SPV,Low,Savings,Branch,No,None,Partly verified,No
+C0005,Salaried,High,Savings,Online,No,None,Partly verified,No
+C0006,Company,Low,Savings,Branch,No,None,Verified,No
+C0007,Company,Low,Savings,Branch,No,Serious,Verified,No
+C0008,Salaried,Medium,Savings,Branch,Yes,None,Verified,No
+C0009,Company,Medium,Savings,Branch,No,None,Verified,No
+C0010,Trust / SPV,Low,Loan,Branch,No,None,Verified,No
+C0011,Company,Low,Loan,Third party,No,None,Unclear,No
+C0012,Salaried,Low,Savings,Online,No,None,Verified,No
+C0013,Trust / SPV,Low,Trade finance,Third party,No,None,Partly verified,No
+C0014,Salaried,Medium,Savings,Branch,No,Serious,Partly verified,No
+C0015,Salaried,Low,Trade finance,Third party,No,None,Verified,No
+C0016,Company,Low,Loan,Online,No,None,Verified,No
+C0017,Trust / SPV,Medium,Savings,Branch,No,Serious,Verified,No
+C0018,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0019,Salaried,Low,Loan,Online,No,None,Unclear,No
+C0020,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0021,Salaried,Medium,Savings,Third party,No,None,Verified,No
+C0022,Salaried,Low,Trade finance,Online,No,Minor,Partly verified,No
+C0023,Salaried,Low,Savings,Online,No,None,Unclear,No
+C0024,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0025,Salaried,High,Savings,Third party,No,None,Unclear,No
+C0026,Trust / SPV,High,Trade finance,Branch,No,None,Verified,No
+C0027,Salaried,High,Savings,Online,No,None,Unclear,Yes
+C0028,Company,Medium,Savings,Branch,Yes,None,Verified,No
+C0029,Salaried,Medium,Loan,Third party,No,Serious,Verified,No
+C0030,Company,Medium,Savings,Branch,No,None,Verified,No
+C0031,Salaried,Medium,Loan,Third party,No,None,Verified,No
+C0032,Company,Low,Savings,Online,No,None,Unclear,Yes
+C0033,Salaried,Low,Savings,Third party,No,Minor,Verified,No
+C0034,Company,Medium,Loan,Third party,No,None,Partly verified,No
+C0035,Company,High,Savings,Branch,No,None,Verified,No
+C0036,Company,Low,Loan,Branch,No,Minor,Partly verified,No
+C0037,Salaried,Low,Savings,Online,No,None,Partly verified,No
+C0038,Salaried,Low,Savings,Third party,No,None,Partly verified,No
+C0039,Salaried,Low,Savings,Third party,No,Minor,Unclear,No
+C0040,Salaried,Low,Loan,Third party,No,None,Verified,No
+C0041,Trust / SPV,High,Trade finance,Third party,No,None,Verified,No
+C0042,Company,High,Trade finance,Branch,No,None,Partly verified,No
+C0043,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0044,Salaried,High,Trade finance,Branch,No,None,Unclear,No
+C0045,Trust / SPV,Low,Trade finance,Branch,Yes,None,Verified,No
+C0046,Company,Low,Loan,Online,No,None,Verified,No
+C0047,Salaried,High,Loan,Online,No,None,Verified,No
+C0048,Company,Low,Savings,Third party,No,None,Verified,No
+C0049,Salaried,Low,Savings,Branch,No,None,Unclear,No
+C0050,Salaried,Low,Savings,Branch,No,None,Partly verified,No
+C0051,Salaried,Low,Savings,Third party,No,None,Verified,No
+C0052,Company,Low,Trade finance,Online,No,None,Verified,No
+C0053,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0054,Salaried,Low,Loan,Branch,No,Minor,Verified,No
+C0055,Salaried,High,Loan,Branch,No,Minor,Verified,No
+C0056,Company,High,Loan,Third party,No,None,Partly verified,No
+C0057,Company,Low,Trade finance,Online,No,None,Verified,No
+C0058,Company,Low,Loan,Branch,No,None,Verified,No
+C0059,Salaried,Low,Savings,Online,No,None,Verified,No
+C0060,Salaried,Low,Savings,Third party,No,None,Partly verified,No
+C0061,Salaried,Low,Savings,Online,No,Serious,Verified,No
+C0062,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0063,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0064,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0065,Company,Low,Loan,Third party,No,None,Verified,No
+C0066,Trust / SPV,Low,Loan,Online,No,Minor,Unclear,No
+C0067,Salaried,Low,Savings,Online,No,None,Partly verified,No
+C0068,Salaried,Medium,Loan,Branch,No,Serious,Verified,No
+C0069,Salaried,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0070,Salaried,Medium,Trade finance,Online,No,Serious,Partly verified,No
+C0071,Salaried,Low,Loan,Branch,No,Minor,Verified,No
+C0072,Company,Medium,Loan,Branch,No,Serious,Verified,No
+C0073,Salaried,Low,Savings,Online,No,Minor,Partly verified,No
+C0074,Trust / SPV,Low,Savings,Online,No,None,Partly verified,No
+C0075,Salaried,Medium,Savings,Third party,No,None,Verified,No
+C0076,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0077,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0078,Company,Low,Loan,Branch,No,None,Verified,No
+C0079,Salaried,Medium,Savings,Branch,No,None,Unclear,No
+C0080,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0081,Trust / SPV,Medium,Loan,Branch,No,None,Partly verified,No
+C0082,Salaried,Low,Savings,Branch,No,None,Partly verified,No
+C0083,Salaried,Medium,Savings,Branch,No,None,Unclear,No
+C0084,Company,Medium,Loan,Branch,No,None,Verified,No
+C0085,Trust / SPV,Low,Loan,Online,No,Serious,Verified,No
+C0086,Company,Low,Savings,Branch,No,None,Verified,No
+C0087,Salaried,Medium,Loan,Online,No,Serious,Partly verified,No
+C0088,Company,High,Savings,Online,No,Minor,Partly verified,No
+C0089,Salaried,Low,Loan,Online,No,None,Partly verified,No
+C0090,Trust / SPV,Low,Savings,Branch,No,None,Verified,No
+C0091,Salaried,High,Trade finance,Online,Yes,Serious,Partly verified,No
+C0092,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0093,Salaried,Low,Savings,Branch,No,Minor,Verified,No
+C0094,Salaried,High,Trade finance,Online,No,None,Verified,No
+C0095,Salaried,Low,Trade finance,Online,No,None,Verified,No
+C0096,Company,Medium,Loan,Branch,No,Serious,Verified,No
+C0097,Salaried,High,Loan,Branch,No,None,Verified,No
+C0098,Trust / SPV,High,Savings,Branch,No,None,Partly verified,No
+C0099,Salaried,Medium,Trade finance,Branch,No,None,Unclear,No
+C0100,Trust / SPV,High,Savings,Online,No,Serious,Verified,No
+C0101,Salaried,Low,Loan,Third party,No,None,Verified,No
+C0102,Company,Low,Savings,Branch,No,None,Verified,No
+C0103,Company,Low,Loan,Online,No,None,Partly verified,No
+C0104,Trust / SPV,Low,Savings,Online,No,Minor,Partly verified,No
+C0105,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0106,Salaried,Medium,Loan,Third party,No,Minor,Verified,No
+C0107,Company,Medium,Trade finance,Branch,No,None,Unclear,Yes
+C0108,Company,Low,Savings,Online,No,None,Partly verified,No
+C0109,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0110,Salaried,Low,Trade finance,Online,No,Minor,Verified,No
+C0111,Salaried,Low,Savings,Third party,No,None,Verified,No
+C0112,Salaried,Medium,Loan,Branch,No,Minor,Verified,No
+C0113,Salaried,Low,Loan,Online,Yes,None,Unclear,No
+C0114,Salaried,Medium,Loan,Online,No,None,Verified,No
+C0115,Salaried,Medium,Loan,Branch,No,None,Partly verified,No
+C0116,Company,Medium,Loan,Third party,No,None,Verified,No
+C0117,Company,Low,Savings,Online,No,None,Verified,No
+C0118,Salaried,High,Trade finance,Branch,No,None,Partly verified,No
+C0119,Salaried,Low,Trade finance,Branch,Yes,Minor,Partly verified,No
+C0120,Trust / SPV,Medium,Savings,Online,No,None,Verified,No
+C0121,Company,Medium,Trade finance,Third party,No,None,Verified,No
+C0122,Company,High,Savings,Branch,No,Minor,Verified,No
+C0123,Salaried,High,Savings,Online,No,Minor,Verified,No
+C0124,Company,Medium,Trade finance,Branch,No,None,Verified,No
+C0125,Salaried,Low,Trade finance,Branch,No,None,Unclear,No
+C0126,Salaried,Medium,Loan,Third party,No,None,Verified,No
+C0127,Company,Low,Loan,Online,No,None,Partly verified,No
+C0128,Salaried,Medium,Savings,Online,No,None,Partly verified,No
+C0129,Salaried,High,Savings,Third party,No,None,Verified,No
+C0130,Company,Low,Savings,Online,No,None,Verified,No
+C0131,Company,Low,Loan,Online,No,None,Verified,No
+C0132,Trust / SPV,Low,Loan,Third party,No,None,Unclear,No
+C0133,Salaried,Low,Loan,Online,No,None,Verified,No
+C0134,Salaried,Low,Loan,Online,No,Serious,Verified,No
+C0135,Company,Low,Loan,Third party,No,Minor,Partly verified,No
+C0136,Salaried,Low,Savings,Online,No,None,Verified,No
+C0137,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0138,Company,Medium,Loan,Online,No,None,Verified,No
+C0139,Company,High,Loan,Third party,No,None,Verified,No
+C0140,Company,Low,Savings,Third party,No,Minor,Verified,No
+C0141,Company,High,Trade finance,Online,No,None,Unclear,No
+C0142,Salaried,Low,Loan,Branch,No,None,Partly verified,No
+C0143,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0144,Salaried,Medium,Loan,Online,No,None,Verified,No
+C0145,Company,Low,Loan,Online,No,None,Partly verified,No
+C0146,Salaried,Low,Loan,Online,No,None,Verified,No
+C0147,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0148,Salaried,Low,Loan,Online,No,Minor,Verified,No
+C0149,Salaried,Low,Trade finance,Third party,No,None,Partly verified,No
+C0150,Salaried,Low,Savings,Third party,No,Minor,Unclear,No
+C0151,Company,Low,Loan,Online,No,None,Verified,No
+C0152,Salaried,Low,Savings,Online,No,None,Partly verified,No
+C0153,Company,Low,Savings,Branch,No,Minor,Partly verified,No
+C0154,Company,Low,Loan,Online,No,Serious,Verified,No
+C0155,Company,High,Loan,Branch,No,None,Verified,No
+C0156,Salaried,Low,Savings,Online,No,Minor,Verified,No
+C0157,Trust / SPV,Medium,Loan,Online,No,Minor,Unclear,No
+C0158,Company,Medium,Savings,Online,No,None,Verified,No
+C0159,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0160,Salaried,Low,Savings,Branch,No,None,Partly verified,No
+C0161,Salaried,Low,Loan,Branch,No,None,Unclear,No
+C0162,Salaried,Medium,Savings,Branch,Yes,None,Verified,No
+C0163,Trust / SPV,Low,Savings,Online,No,None,Partly verified,No
+C0164,Company,Low,Loan,Branch,No,None,Verified,No
+C0165,Trust / SPV,Low,Savings,Branch,No,Minor,Verified,No
+C0166,Company,High,Savings,Branch,No,None,Verified,No
+C0167,Company,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0168,Salaried,Low,Loan,Branch,No,None,Partly verified,No
+C0169,Company,Low,Trade finance,Third party,No,None,Verified,No
+C0170,Trust / SPV,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0171,Salaried,Medium,Trade finance,Branch,No,None,Unclear,No
+C0172,Salaried,High,Savings,Online,No,None,Verified,No
+C0173,Salaried,High,Savings,Branch,No,Minor,Verified,No
+C0174,Salaried,Low,Trade finance,Online,No,None,Verified,No
+C0175,Salaried,Low,Trade finance,Online,No,None,Verified,No
+C0176,Salaried,Low,Savings,Online,No,None,Unclear,No
+C0177,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0178,Company,Low,Trade finance,Branch,No,None,Unclear,No
+C0179,Salaried,Low,Loan,Third party,No,None,Partly verified,No
+C0180,Company,Medium,Loan,Online,No,None,Verified,No
+C0181,Salaried,Medium,Savings,Online,No,Minor,Verified,No
+C0182,Salaried,Low,Savings,Branch,No,Serious,Verified,No
+C0183,Salaried,Low,Loan,Branch,No,Minor,Partly verified,No
+C0184,Salaried,Low,Trade finance,Online,No,None,Unclear,No
+C0185,Salaried,High,Loan,Third party,No,None,Verified,No
+C0186,Salaried,Low,Savings,Online,No,None,Verified,No
+C0187,Salaried,Low,Trade finance,Branch,Yes,None,Unclear,No
+C0188,Salaried,Medium,Savings,Third party,No,Serious,Verified,No
+C0189,Company,Low,Savings,Online,No,None,Verified,No
+C0190,Company,High,Savings,Online,No,None,Verified,No
+C0191,Salaried,Low,Loan,Online,No,None,Verified,No
+C0192,Salaried,High,Savings,Third party,No,None,Partly verified,No
+C0193,Trust / SPV,Low,Savings,Online,No,None,Verified,No
+C0194,Salaried,High,Trade finance,Online,No,None,Partly verified,No
+C0195,Salaried,Low,Savings,Online,No,None,Verified,No
+C0196,Company,Medium,Savings,Branch,Yes,None,Verified,No
+C0197,Company,Low,Trade finance,Online,No,None,Verified,No
+C0198,Company,Medium,Savings,Third party,No,Minor,Verified,No
+C0199,Salaried,Low,Savings,Online,No,Serious,Unclear,No
+C0200,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0201,Trust / SPV,Low,Loan,Online,No,Minor,Verified,No
+C0202,Salaried,Low,Loan,Online,No,Minor,Verified,No
+C0203,Salaried,Medium,Savings,Third party,No,Minor,Partly verified,No
+C0204,Salaried,Low,Savings,Online,No,None,Verified,No
+C0205,Company,High,Trade finance,Branch,No,None,Verified,No
+C0206,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0207,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0208,Salaried,Low,Trade finance,Online,Yes,None,Verified,No
+C0209,Salaried,High,Loan,Online,No,Minor,Verified,No
+C0210,Company,Medium,Savings,Branch,No,None,Verified,No
+C0211,Salaried,Medium,Savings,Third party,No,None,Unclear,No
+C0212,Company,Low,Trade finance,Online,No,None,Verified,No
+C0213,Salaried,Low,Savings,Online,No,None,Verified,No
+C0214,Salaried,High,Loan,Branch,No,Minor,Verified,No
+C0215,Salaried,Medium,Savings,Online,Yes,None,Partly verified,No
+C0216,Company,Low,Savings,Third party,No,Minor,Verified,No
+C0217,Company,Low,Loan,Online,No,None,Partly verified,No
+C0218,Trust / SPV,Low,Savings,Branch,No,None,Verified,No
+C0219,Trust / SPV,High,Loan,Branch,No,None,Verified,No
+C0220,Salaried,Low,Savings,Third party,No,None,Partly verified,No
+C0221,Company,Medium,Loan,Branch,No,None,Verified,No
+C0222,Salaried,Low,Savings,Online,No,None,Unclear,No
+C0223,Salaried,Low,Loan,Branch,Yes,Minor,Unclear,No
+C0224,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0225,Salaried,High,Loan,Branch,No,None,Verified,No
+C0226,Salaried,Medium,Savings,Branch,No,None,Partly verified,No
+C0227,Company,High,Savings,Third party,No,None,Verified,No
+C0228,Salaried,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0229,Trust / SPV,Low,Trade finance,Branch,No,Serious,Verified,No
+C0230,Trust / SPV,High,Trade finance,Third party,No,None,Verified,No
+C0231,Salaried,High,Loan,Online,No,Minor,Verified,No
+C0232,Salaried,Low,Savings,Branch,No,None,Partly verified,No
+C0233,Company,Low,Trade finance,Third party,No,None,Verified,No
+C0234,Salaried,Low,Savings,Branch,No,None,Partly verified,No
+C0235,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0236,Salaried,Low,Trade finance,Online,No,None,Unclear,No
+C0237,Company,Low,Savings,Branch,No,None,Verified,No
+C0238,Salaried,Low,Loan,Branch,No,Minor,Partly verified,No
+C0239,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0240,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0241,Company,Low,Loan,Online,No,None,Partly verified,No
+C0242,Salaried,Medium,Loan,Online,No,None,Verified,Yes
+C0243,Trust / SPV,Low,Trade finance,Branch,No,Minor,Partly verified,No
+C0244,Company,Low,Trade finance,Branch,No,Minor,Verified,No
+C0245,Company,Low,Loan,Branch,No,None,Verified,No
+C0246,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0247,Salaried,Low,Savings,Third party,No,None,Partly verified,No
+C0248,Company,High,Savings,Branch,No,None,Verified,No
+C0249,Salaried,Medium,Savings,Branch,No,Minor,Verified,No
+C0250,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0251,Salaried,Medium,Savings,Branch,No,Serious,Partly verified,No
+C0252,Company,Low,Savings,Third party,No,None,Partly verified,No
+C0253,Salaried,Low,Savings,Online,No,Minor,Verified,No
+C0254,Company,High,Loan,Third party,No,None,Verified,No
+C0255,Company,High,Trade finance,Branch,No,None,Verified,No
+C0256,Company,High,Savings,Online,No,None,Verified,No
+C0257,Salaried,High,Savings,Third party,Yes,None,Unclear,No
+C0258,Salaried,Medium,Savings,Third party,No,Minor,Verified,No
+C0259,Salaried,Low,Loan,Online,No,Serious,Verified,No
+C0260,Trust / SPV,Low,Savings,Online,No,None,Verified,No
+C0261,Company,Low,Savings,Branch,No,Minor,Verified,No
+C0262,Company,Low,Trade finance,Third party,No,None,Verified,No
+C0263,Salaried,Medium,Savings,Third party,No,None,Verified,No
+C0264,Company,High,Loan,Online,No,Minor,Verified,No
+C0265,Salaried,Low,Savings,Online,No,None,Verified,No
+C0266,Salaried,Medium,Savings,Online,No,Serious,Verified,No
+C0267,Company,Medium,Trade finance,Branch,No,None,Verified,No
+C0268,Company,Low,Savings,Branch,No,None,Unclear,No
+C0269,Company,Medium,Loan,Third party,No,None,Verified,No
+C0270,Salaried,Low,Savings,Online,No,Minor,Verified,No
+C0271,Salaried,Low,Savings,Branch,No,Minor,Verified,No
+C0272,Salaried,High,Trade finance,Online,No,Serious,Verified,No
+C0273,Company,Medium,Loan,Branch,No,None,Verified,No
+C0274,Salaried,High,Savings,Online,No,Serious,Partly verified,No
+C0275,Trust / SPV,Low,Savings,Third party,No,Minor,Unclear,No
+C0276,Company,Low,Savings,Third party,No,None,Unclear,No
+C0277,Company,Medium,Savings,Online,No,None,Verified,No
+C0278,Company,Medium,Loan,Branch,No,None,Verified,No
+C0279,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0280,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0281,Trust / SPV,High,Loan,Branch,No,None,Verified,No
+C0282,Salaried,Low,Savings,Online,No,None,Verified,No
+C0283,Company,Low,Savings,Branch,No,None,Verified,No
+C0284,Salaried,Low,Trade finance,Third party,Yes,None,Verified,No
+C0285,Salaried,Low,Trade finance,Third party,No,None,Verified,No
+C0286,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0287,Company,Medium,Trade finance,Online,No,None,Verified,No
+C0288,Company,Medium,Savings,Online,No,None,Partly verified,No
+C0289,Company,Low,Trade finance,Online,No,None,Unclear,No
+C0290,Salaried,Medium,Savings,Third party,No,None,Verified,No
+C0291,Company,Low,Loan,Branch,Yes,None,Verified,No
+C0292,Trust / SPV,Low,Savings,Branch,No,None,Verified,No
+C0293,Salaried,Low,Loan,Online,No,None,Verified,No
+C0294,Salaried,High,Savings,Third party,No,None,Verified,No
+C0295,Salaried,Low,Savings,Online,No,None,Partly verified,No
+C0296,Company,Medium,Loan,Branch,Yes,None,Verified,No
+C0297,Company,High,Savings,Branch,No,None,Verified,No
+C0298,Company,Low,Loan,Branch,No,None,Partly verified,No
+C0299,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0300,Salaried,Medium,Loan,Online,No,None,Partly verified,No
+C0301,Company,Medium,Savings,Online,No,None,Verified,No
+C0302,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0303,Company,Medium,Trade finance,Online,No,None,Verified,No
+C0304,Salaried,Low,Savings,Branch,No,Serious,Verified,No
+C0305,Company,Low,Trade finance,Online,No,None,Partly verified,No
+C0306,Salaried,Low,Savings,Online,No,Minor,Verified,No
+C0307,Salaried,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0308,Trust / SPV,Low,Trade finance,Online,No,Serious,Verified,No
+C0309,Company,Low,Trade finance,Online,No,Minor,Verified,No
+C0310,Company,Medium,Savings,Branch,No,None,Verified,No
+C0311,Salaried,Low,Savings,Online,No,None,Partly verified,No
+C0312,Company,Low,Trade finance,Online,No,Serious,Partly verified,No
+C0313,Trust / SPV,Low,Loan,Third party,No,None,Verified,No
+C0314,Salaried,Low,Savings,Online,No,None,Verified,No
+C0315,Trust / SPV,Low,Trade finance,Branch,No,Minor,Partly verified,No
+C0316,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0317,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0318,Salaried,Low,Loan,Online,No,Minor,Verified,No
+C0319,Trust / SPV,Low,Loan,Branch,No,None,Unclear,No
+C0320,Company,Low,Savings,Third party,No,None,Verified,No
+C0321,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0322,Salaried,Medium,Trade finance,Third party,No,None,Verified,No
+C0323,Company,Low,Savings,Third party,No,Minor,Partly verified,No
+C0324,Trust / SPV,Low,Loan,Branch,No,None,Partly verified,No
+C0325,Salaried,Low,Loan,Third party,No,None,Partly verified,No
+C0326,Salaried,High,Savings,Branch,No,None,Verified,No
+C0327,Company,Medium,Loan,Third party,No,None,Verified,No
+C0328,Company,Low,Savings,Third party,Yes,None,Verified,No
+C0329,Company,Low,Trade finance,Third party,No,None,Partly verified,No
+C0330,Salaried,Medium,Loan,Third party,No,None,Verified,No
+C0331,Salaried,Low,Loan,Online,No,None,Verified,No
+C0332,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0333,Salaried,Low,Loan,Third party,No,None,Partly verified,No
+C0334,Company,Low,Savings,Branch,No,None,Verified,No
+C0335,Company,Low,Loan,Online,No,Serious,Verified,No
+C0336,Company,Low,Savings,Online,No,Minor,Partly verified,No
+C0337,Company,Low,Savings,Online,No,None,Verified,No
+C0338,Salaried,Medium,Savings,Branch,No,None,Partly verified,No
+C0339,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0340,Trust / SPV,Medium,Trade finance,Online,No,None,Verified,No
+C0341,Salaried,Low,Savings,Online,No,None,Partly verified,No
+C0342,Trust / SPV,Low,Savings,Branch,No,None,Verified,No
+C0343,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0344,Salaried,High,Loan,Branch,No,None,Verified,No
+C0345,Company,High,Trade finance,Branch,No,Minor,Partly verified,No
+C0346,Salaried,Low,Savings,Branch,Yes,None,Verified,No
+C0347,Trust / SPV,Low,Loan,Branch,Yes,None,Verified,No
+C0348,Company,Low,Loan,Branch,Yes,None,Verified,No
+C0349,Company,Medium,Loan,Branch,No,None,Verified,No
+C0350,Company,Low,Savings,Online,No,None,Unclear,No
+C0351,Salaried,Low,Savings,Branch,No,Minor,Partly verified,No
+C0352,Company,Low,Savings,Branch,No,None,Partly verified,No
+C0353,Trust / SPV,Low,Savings,Online,No,None,Verified,No
+C0354,Salaried,Low,Trade finance,Third party,No,Minor,Verified,No
+C0355,Company,Medium,Savings,Third party,No,None,Unclear,No
+C0356,Salaried,High,Trade finance,Branch,No,None,Verified,No
+C0357,Company,Low,Savings,Online,No,None,Verified,No
+C0358,Trust / SPV,Low,Loan,Branch,No,None,Verified,No
+C0359,Salaried,Low,Savings,Third party,No,None,Partly verified,No
+C0360,Trust / SPV,Medium,Savings,Online,No,Minor,Verified,No
+C0361,Salaried,Low,Savings,Third party,No,None,Unclear,No
+C0362,Company,High,Trade finance,Branch,No,None,Partly verified,No
+C0363,Salaried,High,Savings,Third party,No,None,Partly verified,No
+C0364,Salaried,Medium,Trade finance,Online,No,None,Partly verified,No
+C0365,Company,Medium,Savings,Third party,No,None,Verified,No
+C0366,Salaried,Low,Savings,Online,No,Minor,Verified,No
+C0367,Company,High,Trade finance,Branch,No,None,Unclear,No
+C0368,Company,High,Trade finance,Branch,No,None,Verified,No
+C0369,Salaried,Low,Trade finance,Online,Yes,None,Verified,No
+C0370,Company,High,Loan,Branch,No,None,Verified,No
+C0371,Salaried,Medium,Trade finance,Third party,No,Serious,Unclear,No
+C0372,Company,High,Trade finance,Branch,No,Serious,Verified,No
+C0373,Salaried,High,Savings,Third party,No,None,Verified,No
+C0374,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0375,Company,High,Trade finance,Online,No,None,Verified,No
+C0376,Trust / SPV,Medium,Loan,Branch,No,Minor,Verified,No
+C0377,Trust / SPV,Low,Savings,Branch,No,None,Unclear,No
+C0378,Company,Medium,Savings,Branch,No,None,Unclear,No
+C0379,Salaried,Low,Savings,Online,No,None,Verified,No
+C0380,Salaried,Low,Loan,Third party,No,None,Verified,No
+C0381,Company,Medium,Savings,Branch,No,None,Verified,No
+C0382,Salaried,Low,Savings,Online,No,None,Verified,No
+C0383,Salaried,Low,Savings,Online,No,None,Verified,No
+C0384,Company,Low,Savings,Online,Yes,None,Verified,No
+C0385,Company,Low,Loan,Third party,No,Minor,Verified,No
+C0386,Trust / SPV,Medium,Loan,Third party,No,None,Verified,No
+C0387,Company,Low,Trade finance,Third party,No,None,Verified,No
+C0388,Salaried,High,Loan,Third party,No,Minor,Unclear,No
+C0389,Salaried,Low,Savings,Branch,No,Minor,Partly verified,No
+C0390,Salaried,Low,Savings,Branch,No,Minor,Unclear,No
+C0391,Company,Low,Savings,Online,No,None,Verified,No
+C0392,Company,Low,Savings,Branch,No,None,Verified,No
+C0393,Salaried,Low,Loan,Third party,No,None,Partly verified,No
+C0394,Salaried,Low,Loan,Branch,No,None,Unclear,No
+C0395,Company,Low,Savings,Online,No,None,Partly verified,No
+C0396,Company,High,Trade finance,Online,No,None,Verified,No
+C0397,Trust / SPV,High,Savings,Branch,No,Minor,Verified,No
+C0398,Trust / SPV,Medium,Savings,Third party,No,None,Verified,No
+C0399,Salaried,Medium,Savings,Third party,No,None,Verified,No
+C0400,Company,Medium,Savings,Branch,No,None,Unclear,No
+C0401,Company,Medium,Savings,Branch,No,Minor,Partly verified,No
+C0402,Trust / SPV,Medium,Loan,Branch,No,Minor,Verified,No
+C0403,Company,Low,Savings,Branch,No,None,Partly verified,No
+C0404,Salaried,Low,Loan,Online,No,None,Verified,No
+C0405,Salaried,Low,Savings,Third party,No,Minor,Verified,No
+C0406,Trust / SPV,Low,Savings,Online,No,Minor,Partly verified,No
+C0407,Company,Medium,Loan,Online,Yes,None,Verified,No
+C0408,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0409,Trust / SPV,Medium,Loan,Third party,No,Minor,Verified,No
+C0410,Salaried,Low,Trade finance,Online,No,None,Verified,No
+C0411,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0412,Salaried,High,Loan,Third party,No,Minor,Verified,No
+C0413,Salaried,Low,Savings,Third party,No,None,Verified,No
+C0414,Trust / SPV,Low,Savings,Online,No,None,Verified,No
+C0415,Company,Low,Savings,Online,No,Minor,Verified,No
+C0416,Salaried,Medium,Loan,Branch,Yes,None,Verified,No
+C0417,Salaried,Low,Savings,Third party,No,None,Verified,No
+C0418,Company,Low,Savings,Branch,No,None,Partly verified,No
+C0419,Salaried,Medium,Loan,Branch,No,Serious,Verified,No
+C0420,Salaried,Low,Trade finance,Third party,No,None,Partly verified,No
+C0421,Company,Medium,Savings,Branch,No,None,Partly verified,No
+C0422,Salaried,Low,Trade finance,Online,No,None,Partly verified,No
+C0423,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0424,Company,Low,Loan,Branch,No,None,Partly verified,No
+C0425,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0426,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0427,Trust / SPV,Medium,Loan,Branch,No,None,Partly verified,No
+C0428,Salaried,Low,Trade finance,Branch,No,None,Verified,No
+C0429,Salaried,Medium,Savings,Online,No,Minor,Verified,No
+C0430,Company,Low,Savings,Branch,No,Minor,Verified,No
+C0431,Salaried,Low,Trade finance,Branch,No,Minor,Partly verified,No
+C0432,Company,Low,Loan,Branch,No,None,Verified,No
+C0433,Company,Medium,Savings,Branch,No,None,Partly verified,No
+C0434,Trust / SPV,Low,Trade finance,Branch,No,None,Verified,No
+C0435,Company,Medium,Loan,Online,No,Serious,Partly verified,No
+C0436,Salaried,Medium,Savings,Online,No,None,Partly verified,No
+C0437,Company,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0438,Trust / SPV,Low,Savings,Branch,Yes,None,Verified,No
+C0439,Salaried,Low,Savings,Third party,No,Minor,Verified,No
+C0440,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0441,Company,Low,Loan,Branch,No,Serious,Verified,No
+C0442,Salaried,Low,Loan,Online,No,None,Partly verified,No
+C0443,Company,Low,Savings,Third party,Yes,None,Verified,No
+C0444,Salaried,Low,Savings,Online,No,None,Verified,No
+C0445,Trust / SPV,Low,Savings,Online,No,None,Verified,No
+C0446,Company,Medium,Loan,Online,No,Serious,Verified,No
+C0447,Salaried,Low,Trade finance,Third party,No,None,Unclear,No
+C0448,Company,Medium,Savings,Branch,No,Minor,Verified,No
+C0449,Trust / SPV,High,Loan,Branch,Yes,Serious,Verified,No
+C0450,Salaried,Medium,Loan,Branch,No,Minor,Partly verified,No
+C0451,Company,Low,Loan,Branch,No,None,Unclear,No
+C0452,Trust / SPV,Low,Loan,Branch,No,None,Verified,No
+C0453,Company,Low,Loan,Third party,No,Minor,Partly verified,No
+C0454,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0455,Company,Medium,Savings,Online,No,Minor,Verified,No
+C0456,Company,High,Loan,Online,No,Minor,Partly verified,No
+C0457,Company,High,Savings,Third party,Yes,None,Verified,No
+C0458,Salaried,Medium,Loan,Third party,No,Minor,Partly verified,No
+C0459,Company,Low,Loan,Online,Yes,None,Verified,No
+C0460,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0461,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0462,Company,Medium,Savings,Online,No,Minor,Verified,No
+C0463,Salaried,Low,Loan,Branch,No,None,Verified,No
+C0464,Salaried,Low,Savings,Online,No,Serious,Partly verified,No
+C0465,Salaried,Medium,Savings,Third party,No,None,Unclear,No
+C0466,Salaried,High,Trade finance,Branch,No,None,Unclear,No
+C0467,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0468,Salaried,High,Loan,Branch,No,None,Partly verified,No
+C0469,Salaried,Low,Loan,Online,Yes,Minor,Verified,No
+C0470,Company,Low,Savings,Branch,No,None,Partly verified,No
+C0471,Company,Low,Savings,Branch,No,None,Verified,No
+C0472,Salaried,Medium,Loan,Online,No,None,Verified,No
+C0473,Salaried,Medium,Savings,Branch,No,None,Verified,No
+C0474,Salaried,Low,Savings,Branch,No,None,Unclear,No
+C0475,Company,High,Loan,Online,No,Serious,Verified,No
+C0476,Salaried,Low,Loan,Online,No,None,Partly verified,No
+C0477,Salaried,Low,Loan,Online,No,None,Partly verified,No
+C0478,Salaried,Medium,Trade finance,Third party,No,Serious,Verified,No
+C0479,Salaried,Low,Savings,Online,No,None,Verified,No
+C0480,Salaried,Medium,Trade finance,Branch,No,None,Verified,No
+C0481,Company,Low,Savings,Branch,No,None,Verified,No
+C0482,Salaried,Medium,Savings,Online,No,None,Verified,No
+C0483,Company,Low,Loan,Third party,No,None,Verified,No
+C0484,Trust / SPV,Low,Savings,Branch,No,None,Verified,No
+C0485,Company,High,Loan,Online,Yes,None,Partly verified,No
+C0486,Salaried,Medium,Loan,Branch,No,None,Verified,No
+C0487,Company,Medium,Trade finance,Online,No,None,Verified,No
+C0488,Trust / SPV,Medium,Trade finance,Online,No,None,Verified,No
+C0489,Salaried,Low,Savings,Branch,No,None,Verified,No
+C0490,Salaried,High,Savings,Online,No,Minor,Partly verified,No
+C0491,Salaried,Low,Loan,Branch,No,Minor,Verified,No
+C0492,Trust / SPV,Low,Savings,Third party,No,None,Verified,No
+C0493,Salaried,Low,Savings,Online,No,None,Verified,No
+C0494,Salaried,Low,Trade finance,Online,No,None,Verified,No
+C0495,Company,Low,Savings,Online,No,None,Verified,No
+C0496,Salaried,Low,Savings,Third party,No,None,Verified,No
+C0497,Company,Low,Savings,Branch,Yes,Minor,Verified,No
+C0498,Company,Medium,Trade finance,Branch,No,None,Partly verified,No
+C0499,Salaried,Medium,Savings,Branch,No,None,Partly verified,No
+C0500,Salaried,Low,Savings,Online,No,None,Partly verified,No

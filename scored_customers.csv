@@ -1,0 +1,501 @@
+customer_id,customer_type,country_risk,product,channel,pep,adverse_media,source_of_funds,sanctions_match,score,rating,action
+C0001,Company,Low,Savings,Branch,No,None,Unclear,No,1.35,Low,Basic due diligence
+C0002,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0003,Salaried,Medium,Trade finance,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0004,Trust / SPV,Low,Savings,Branch,No,None,Partly verified,No,1.4,Low,Basic due diligence
+C0005,Salaried,High,Savings,Online,No,None,Partly verified,No,1.6,Medium,Standard due diligence
+C0006,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0007,Company,Low,Savings,Branch,No,Serious,Verified,No,1.45,Low,Basic due diligence
+C0008,Salaried,Medium,Savings,Branch,Yes,None,Verified,No,1.5,High,Enhanced due diligence
+C0009,Company,Medium,Savings,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0010,Trust / SPV,Low,Loan,Branch,No,None,Verified,No,1.45,Low,Basic due diligence
+C0011,Company,Low,Loan,Third party,No,None,Unclear,No,1.7,Medium,Standard due diligence
+C0012,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0013,Trust / SPV,Low,Trade finance,Third party,No,None,Partly verified,No,1.9,Medium,Standard due diligence
+C0014,Salaried,Medium,Savings,Branch,No,Serious,Partly verified,No,1.6,Medium,Standard due diligence
+C0015,Salaried,Low,Trade finance,Third party,No,None,Verified,No,1.5,Low,Basic due diligence
+C0016,Company,Low,Loan,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0017,Trust / SPV,Medium,Savings,Branch,No,Serious,Verified,No,1.8,Medium,Standard due diligence
+C0018,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0019,Salaried,Low,Loan,Online,No,None,Unclear,No,1.45,Low,Basic due diligence
+C0020,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0021,Salaried,Medium,Savings,Third party,No,None,Verified,No,1.4,Low,Basic due diligence
+C0022,Salaried,Low,Trade finance,Online,No,Minor,Partly verified,No,1.65,Medium,Standard due diligence
+C0023,Salaried,Low,Savings,Online,No,None,Unclear,No,1.3,Low,Basic due diligence
+C0024,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0025,Salaried,High,Savings,Third party,No,None,Unclear,No,1.8,Medium,Standard due diligence
+C0026,Trust / SPV,High,Trade finance,Branch,No,None,Verified,No,2.0,Medium,Standard due diligence
+C0027,Salaried,High,Savings,Online,No,None,Unclear,Yes,1.7,Prohibited,Stop and escalate
+C0028,Company,Medium,Savings,Branch,Yes,None,Verified,No,1.65,High,Enhanced due diligence
+C0029,Salaried,Medium,Loan,Third party,No,Serious,Verified,No,1.85,Medium,Standard due diligence
+C0030,Company,Medium,Savings,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0031,Salaried,Medium,Loan,Third party,No,None,Verified,No,1.55,Low,Basic due diligence
+C0032,Company,Low,Savings,Online,No,None,Unclear,Yes,1.45,Prohibited,Stop and escalate
+C0033,Salaried,Low,Savings,Third party,No,Minor,Verified,No,1.35,Low,Basic due diligence
+C0034,Company,Medium,Loan,Third party,No,None,Partly verified,No,1.8,Medium,Standard due diligence
+C0035,Company,High,Savings,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0036,Company,Low,Loan,Branch,No,Minor,Partly verified,No,1.55,Low,Basic due diligence
+C0037,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
+C0038,Salaried,Low,Savings,Third party,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0039,Salaried,Low,Savings,Third party,No,Minor,Unclear,No,1.55,Low,Basic due diligence
+C0040,Salaried,Low,Loan,Third party,No,None,Verified,No,1.35,Low,Basic due diligence
+C0041,Trust / SPV,High,Trade finance,Third party,No,None,Verified,No,2.2,High,Enhanced due diligence
+C0042,Company,High,Trade finance,Branch,No,None,Partly verified,No,1.95,Medium,Standard due diligence
+C0043,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0044,Salaried,High,Trade finance,Branch,No,None,Unclear,No,1.9,Medium,Standard due diligence
+C0045,Trust / SPV,Low,Trade finance,Branch,Yes,None,Verified,No,1.9,High,Enhanced due diligence
+C0046,Company,Low,Loan,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0047,Salaried,High,Loan,Online,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0048,Company,Low,Savings,Third party,No,None,Verified,No,1.35,Low,Basic due diligence
+C0049,Salaried,Low,Savings,Branch,No,None,Unclear,No,1.2,Low,Basic due diligence
+C0050,Salaried,Low,Savings,Branch,No,None,Partly verified,No,1.1,Low,Basic due diligence
+C0051,Salaried,Low,Savings,Third party,No,None,Verified,No,1.2,Low,Basic due diligence
+C0052,Company,Low,Trade finance,Online,No,None,Verified,No,1.55,Low,Basic due diligence
+C0053,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0054,Salaried,Low,Loan,Branch,No,Minor,Verified,No,1.3,Low,Basic due diligence
+C0055,Salaried,High,Loan,Branch,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0056,Company,High,Loan,Third party,No,None,Partly verified,No,2.0,Medium,Standard due diligence
+C0057,Company,Low,Trade finance,Online,No,None,Verified,No,1.55,Low,Basic due diligence
+C0058,Company,Low,Loan,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0059,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0060,Salaried,Low,Savings,Third party,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0061,Salaried,Low,Savings,Online,No,Serious,Verified,No,1.4,Low,Basic due diligence
+C0062,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0063,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0064,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0065,Company,Low,Loan,Third party,No,None,Verified,No,1.5,Low,Basic due diligence
+C0066,Trust / SPV,Low,Loan,Online,No,Minor,Unclear,No,1.9,Medium,Standard due diligence
+C0067,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
+C0068,Salaried,Medium,Loan,Branch,No,Serious,Verified,No,1.65,Medium,Standard due diligence
+C0069,Salaried,Medium,Trade finance,Branch,No,None,Partly verified,No,1.6,Medium,Standard due diligence
+C0070,Salaried,Medium,Trade finance,Online,No,Serious,Partly verified,No,2.0,Medium,Standard due diligence
+C0071,Salaried,Low,Loan,Branch,No,Minor,Verified,No,1.3,Low,Basic due diligence
+C0072,Company,Medium,Loan,Branch,No,Serious,Verified,No,1.8,Medium,Standard due diligence
+C0073,Salaried,Low,Savings,Online,No,Minor,Partly verified,No,1.35,Low,Basic due diligence
+C0074,Trust / SPV,Low,Savings,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0075,Salaried,Medium,Savings,Third party,No,None,Verified,No,1.4,Low,Basic due diligence
+C0076,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0077,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0078,Company,Low,Loan,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0079,Salaried,Medium,Savings,Branch,No,None,Unclear,No,1.4,Low,Basic due diligence
+C0080,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0081,Trust / SPV,Medium,Loan,Branch,No,None,Partly verified,No,1.75,Medium,Standard due diligence
+C0082,Salaried,Low,Savings,Branch,No,None,Partly verified,No,1.1,Low,Basic due diligence
+C0083,Salaried,Medium,Savings,Branch,No,None,Unclear,No,1.4,Low,Basic due diligence
+C0084,Company,Medium,Loan,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0085,Trust / SPV,Low,Loan,Online,No,Serious,Verified,No,1.85,Medium,Standard due diligence
+C0086,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0087,Salaried,Medium,Loan,Online,No,Serious,Partly verified,No,1.85,Medium,Standard due diligence
+C0088,Company,High,Savings,Online,No,Minor,Partly verified,No,1.9,Medium,Standard due diligence
+C0089,Salaried,Low,Loan,Online,No,None,Partly verified,No,1.35,Low,Basic due diligence
+C0090,Trust / SPV,Low,Savings,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0091,Salaried,High,Trade finance,Online,Yes,Serious,Partly verified,No,2.5,High,Enhanced due diligence
+C0092,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0093,Salaried,Low,Savings,Branch,No,Minor,Verified,No,1.15,Low,Basic due diligence
+C0094,Salaried,High,Trade finance,Online,No,None,Verified,No,1.8,Medium,Standard due diligence
+C0095,Salaried,Low,Trade finance,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0096,Company,Medium,Loan,Branch,No,Serious,Verified,No,1.8,Medium,Standard due diligence
+C0097,Salaried,High,Loan,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0098,Trust / SPV,High,Savings,Branch,No,None,Partly verified,No,1.8,Medium,Standard due diligence
+C0099,Salaried,Medium,Trade finance,Branch,No,None,Unclear,No,1.7,Medium,Standard due diligence
+C0100,Trust / SPV,High,Savings,Online,No,Serious,Verified,No,2.1,Medium,Standard due diligence
+C0101,Salaried,Low,Loan,Third party,No,None,Verified,No,1.35,Low,Basic due diligence
+C0102,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0103,Company,Low,Loan,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0104,Trust / SPV,Low,Savings,Online,No,Minor,Partly verified,No,1.65,Medium,Standard due diligence
+C0105,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0106,Salaried,Medium,Loan,Third party,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0107,Company,Medium,Trade finance,Branch,No,None,Unclear,Yes,1.85,Prohibited,Stop and escalate
+C0108,Company,Low,Savings,Online,No,None,Partly verified,No,1.35,Low,Basic due diligence
+C0109,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0110,Salaried,Low,Trade finance,Online,No,Minor,Verified,No,1.55,Low,Basic due diligence
+C0111,Salaried,Low,Savings,Third party,No,None,Verified,No,1.2,Low,Basic due diligence
+C0112,Salaried,Medium,Loan,Branch,No,Minor,Verified,No,1.5,Low,Basic due diligence
+C0113,Salaried,Low,Loan,Online,Yes,None,Unclear,No,1.75,High,Enhanced due diligence
+C0114,Salaried,Medium,Loan,Online,No,None,Verified,No,1.45,Low,Basic due diligence
+C0115,Salaried,Medium,Loan,Branch,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0116,Company,Medium,Loan,Third party,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0117,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0118,Salaried,High,Trade finance,Branch,No,None,Partly verified,No,1.8,Medium,Standard due diligence
+C0119,Salaried,Low,Trade finance,Branch,Yes,Minor,Partly verified,No,1.85,High,Enhanced due diligence
+C0120,Trust / SPV,Medium,Savings,Online,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0121,Company,Medium,Trade finance,Third party,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0122,Company,High,Savings,Branch,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0123,Salaried,High,Savings,Online,No,Minor,Verified,No,1.65,Medium,Standard due diligence
+C0124,Company,Medium,Trade finance,Branch,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0125,Salaried,Low,Trade finance,Branch,No,None,Unclear,No,1.5,Low,Basic due diligence
+C0126,Salaried,Medium,Loan,Third party,No,None,Verified,No,1.55,Low,Basic due diligence
+C0127,Company,Low,Loan,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0128,Salaried,Medium,Savings,Online,No,None,Partly verified,No,1.4,Low,Basic due diligence
+C0129,Salaried,High,Savings,Third party,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0130,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0131,Company,Low,Loan,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0132,Trust / SPV,Low,Loan,Third party,No,None,Unclear,No,1.85,Medium,Standard due diligence
+C0133,Salaried,Low,Loan,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0134,Salaried,Low,Loan,Online,No,Serious,Verified,No,1.55,Low,Basic due diligence
+C0135,Company,Low,Loan,Third party,No,Minor,Partly verified,No,1.75,Medium,Standard due diligence
+C0136,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0137,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0138,Company,Medium,Loan,Online,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0139,Company,High,Loan,Third party,No,None,Verified,No,1.9,Medium,Standard due diligence
+C0140,Company,Low,Savings,Third party,No,Minor,Verified,No,1.5,Low,Basic due diligence
+C0141,Company,High,Trade finance,Online,No,None,Unclear,No,2.15,Medium,Standard due diligence
+C0142,Salaried,Low,Loan,Branch,No,None,Partly verified,No,1.25,Low,Basic due diligence
+C0143,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0144,Salaried,Medium,Loan,Online,No,None,Verified,No,1.45,Low,Basic due diligence
+C0145,Company,Low,Loan,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0146,Salaried,Low,Loan,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0147,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0148,Salaried,Low,Loan,Online,No,Minor,Verified,No,1.4,Low,Basic due diligence
+C0149,Salaried,Low,Trade finance,Third party,No,None,Partly verified,No,1.6,Medium,Standard due diligence
+C0150,Salaried,Low,Savings,Third party,No,Minor,Unclear,No,1.55,Low,Basic due diligence
+C0151,Company,Low,Loan,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0152,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
+C0153,Company,Low,Savings,Branch,No,Minor,Partly verified,No,1.4,Low,Basic due diligence
+C0154,Company,Low,Loan,Online,No,Serious,Verified,No,1.7,Medium,Standard due diligence
+C0155,Company,High,Loan,Branch,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0156,Salaried,Low,Savings,Online,No,Minor,Verified,No,1.25,Low,Basic due diligence
+C0157,Trust / SPV,Medium,Loan,Online,No,Minor,Unclear,No,2.1,Medium,Standard due diligence
+C0158,Company,Medium,Savings,Online,No,None,Verified,No,1.45,Low,Basic due diligence
+C0159,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0160,Salaried,Low,Savings,Branch,No,None,Partly verified,No,1.1,Low,Basic due diligence
+C0161,Salaried,Low,Loan,Branch,No,None,Unclear,No,1.35,Low,Basic due diligence
+C0162,Salaried,Medium,Savings,Branch,Yes,None,Verified,No,1.5,High,Enhanced due diligence
+C0163,Trust / SPV,Low,Savings,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0164,Company,Low,Loan,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0165,Trust / SPV,Low,Savings,Branch,No,Minor,Verified,No,1.45,Low,Basic due diligence
+C0166,Company,High,Savings,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0167,Company,Medium,Trade finance,Branch,No,None,Partly verified,No,1.75,Medium,Standard due diligence
+C0168,Salaried,Low,Loan,Branch,No,None,Partly verified,No,1.25,Low,Basic due diligence
+C0169,Company,Low,Trade finance,Third party,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0170,Trust / SPV,Medium,Trade finance,Branch,No,None,Partly verified,No,1.9,Medium,Standard due diligence
+C0171,Salaried,Medium,Trade finance,Branch,No,None,Unclear,No,1.7,Medium,Standard due diligence
+C0172,Salaried,High,Savings,Online,No,None,Verified,No,1.5,Low,Basic due diligence
+C0173,Salaried,High,Savings,Branch,No,Minor,Verified,No,1.55,Low,Basic due diligence
+C0174,Salaried,Low,Trade finance,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0175,Salaried,Low,Trade finance,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0176,Salaried,Low,Savings,Online,No,None,Unclear,No,1.3,Low,Basic due diligence
+C0177,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0178,Company,Low,Trade finance,Branch,No,None,Unclear,No,1.65,Medium,Standard due diligence
+C0179,Salaried,Low,Loan,Third party,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0180,Company,Medium,Loan,Online,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0181,Salaried,Medium,Savings,Online,No,Minor,Verified,No,1.45,Low,Basic due diligence
+C0182,Salaried,Low,Savings,Branch,No,Serious,Verified,No,1.3,Low,Basic due diligence
+C0183,Salaried,Low,Loan,Branch,No,Minor,Partly verified,No,1.4,Low,Basic due diligence
+C0184,Salaried,Low,Trade finance,Online,No,None,Unclear,No,1.6,Medium,Standard due diligence
+C0185,Salaried,High,Loan,Third party,No,None,Verified,No,1.75,Medium,Standard due diligence
+C0186,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0187,Salaried,Low,Trade finance,Branch,Yes,None,Unclear,No,1.8,High,Enhanced due diligence
+C0188,Salaried,Medium,Savings,Third party,No,Serious,Verified,No,1.7,Medium,Standard due diligence
+C0189,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0190,Company,High,Savings,Online,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0191,Salaried,Low,Loan,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0192,Salaried,High,Savings,Third party,No,None,Partly verified,No,1.7,Medium,Standard due diligence
+C0193,Trust / SPV,Low,Savings,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0194,Salaried,High,Trade finance,Online,No,None,Partly verified,No,1.9,Medium,Standard due diligence
+C0195,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0196,Company,Medium,Savings,Branch,Yes,None,Verified,No,1.65,High,Enhanced due diligence
+C0197,Company,Low,Trade finance,Online,No,None,Verified,No,1.55,Low,Basic due diligence
+C0198,Company,Medium,Savings,Third party,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0199,Salaried,Low,Savings,Online,No,Serious,Unclear,No,1.6,Medium,Standard due diligence
+C0200,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0201,Trust / SPV,Low,Loan,Online,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0202,Salaried,Low,Loan,Online,No,Minor,Verified,No,1.4,Low,Basic due diligence
+C0203,Salaried,Medium,Savings,Third party,No,Minor,Partly verified,No,1.65,Medium,Standard due diligence
+C0204,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0205,Company,High,Trade finance,Branch,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0206,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0207,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0208,Salaried,Low,Trade finance,Online,Yes,None,Verified,No,1.7,High,Enhanced due diligence
+C0209,Salaried,High,Loan,Online,No,Minor,Verified,No,1.8,Medium,Standard due diligence
+C0210,Company,Medium,Savings,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0211,Salaried,Medium,Savings,Third party,No,None,Unclear,No,1.6,Medium,Standard due diligence
+C0212,Company,Low,Trade finance,Online,No,None,Verified,No,1.55,Low,Basic due diligence
+C0213,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0214,Salaried,High,Loan,Branch,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0215,Salaried,Medium,Savings,Online,Yes,None,Partly verified,No,1.7,High,Enhanced due diligence
+C0216,Company,Low,Savings,Third party,No,Minor,Verified,No,1.5,Low,Basic due diligence
+C0217,Company,Low,Loan,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0218,Trust / SPV,Low,Savings,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0219,Trust / SPV,High,Loan,Branch,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0220,Salaried,Low,Savings,Third party,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0221,Company,Medium,Loan,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0222,Salaried,Low,Savings,Online,No,None,Unclear,No,1.3,Low,Basic due diligence
+C0223,Salaried,Low,Loan,Branch,Yes,Minor,Unclear,No,1.8,High,Enhanced due diligence
+C0224,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0225,Salaried,High,Loan,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0226,Salaried,Medium,Savings,Branch,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0227,Company,High,Savings,Third party,No,None,Verified,No,1.75,Medium,Standard due diligence
+C0228,Salaried,Medium,Trade finance,Branch,No,None,Partly verified,No,1.6,Medium,Standard due diligence
+C0229,Trust / SPV,Low,Trade finance,Branch,No,Serious,Verified,No,1.9,Medium,Standard due diligence
+C0230,Trust / SPV,High,Trade finance,Third party,No,None,Verified,No,2.2,High,Enhanced due diligence
+C0231,Salaried,High,Loan,Online,No,Minor,Verified,No,1.8,Medium,Standard due diligence
+C0232,Salaried,Low,Savings,Branch,No,None,Partly verified,No,1.1,Low,Basic due diligence
+C0233,Company,Low,Trade finance,Third party,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0234,Salaried,Low,Savings,Branch,No,None,Partly verified,No,1.1,Low,Basic due diligence
+C0235,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0236,Salaried,Low,Trade finance,Online,No,None,Unclear,No,1.6,Medium,Standard due diligence
+C0237,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0238,Salaried,Low,Loan,Branch,No,Minor,Partly verified,No,1.4,Low,Basic due diligence
+C0239,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0240,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0241,Company,Low,Loan,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0242,Salaried,Medium,Loan,Online,No,None,Verified,Yes,1.45,Prohibited,Stop and escalate
+C0243,Trust / SPV,Low,Trade finance,Branch,No,Minor,Partly verified,No,1.85,Medium,Standard due diligence
+C0244,Company,Low,Trade finance,Branch,No,Minor,Verified,No,1.6,Medium,Standard due diligence
+C0245,Company,Low,Loan,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0246,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0247,Salaried,Low,Savings,Third party,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0248,Company,High,Savings,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0249,Salaried,Medium,Savings,Branch,No,Minor,Verified,No,1.35,Low,Basic due diligence
+C0250,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0251,Salaried,Medium,Savings,Branch,No,Serious,Partly verified,No,1.6,Medium,Standard due diligence
+C0252,Company,Low,Savings,Third party,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0253,Salaried,Low,Savings,Online,No,Minor,Verified,No,1.25,Low,Basic due diligence
+C0254,Company,High,Loan,Third party,No,None,Verified,No,1.9,Medium,Standard due diligence
+C0255,Company,High,Trade finance,Branch,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0256,Company,High,Savings,Online,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0257,Salaried,High,Savings,Third party,Yes,None,Unclear,No,2.1,High,Enhanced due diligence
+C0258,Salaried,Medium,Savings,Third party,No,Minor,Verified,No,1.55,Low,Basic due diligence
+C0259,Salaried,Low,Loan,Online,No,Serious,Verified,No,1.55,Low,Basic due diligence
+C0260,Trust / SPV,Low,Savings,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0261,Company,Low,Savings,Branch,No,Minor,Verified,No,1.3,Low,Basic due diligence
+C0262,Company,Low,Trade finance,Third party,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0263,Salaried,Medium,Savings,Third party,No,None,Verified,No,1.4,Low,Basic due diligence
+C0264,Company,High,Loan,Online,No,Minor,Verified,No,1.95,Medium,Standard due diligence
+C0265,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0266,Salaried,Medium,Savings,Online,No,Serious,Verified,No,1.6,Medium,Standard due diligence
+C0267,Company,Medium,Trade finance,Branch,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0268,Company,Low,Savings,Branch,No,None,Unclear,No,1.35,Low,Basic due diligence
+C0269,Company,Medium,Loan,Third party,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0270,Salaried,Low,Savings,Online,No,Minor,Verified,No,1.25,Low,Basic due diligence
+C0271,Salaried,Low,Savings,Branch,No,Minor,Verified,No,1.15,Low,Basic due diligence
+C0272,Salaried,High,Trade finance,Online,No,Serious,Verified,No,2.1,Medium,Standard due diligence
+C0273,Company,Medium,Loan,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0274,Salaried,High,Savings,Online,No,Serious,Partly verified,No,1.9,Medium,Standard due diligence
+C0275,Trust / SPV,Low,Savings,Third party,No,Minor,Unclear,No,1.85,Medium,Standard due diligence
+C0276,Company,Low,Savings,Third party,No,None,Unclear,No,1.55,Low,Basic due diligence
+C0277,Company,Medium,Savings,Online,No,None,Verified,No,1.45,Low,Basic due diligence
+C0278,Company,Medium,Loan,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0279,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0280,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0281,Trust / SPV,High,Loan,Branch,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0282,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0283,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0284,Salaried,Low,Trade finance,Third party,Yes,None,Verified,No,1.8,High,Enhanced due diligence
+C0285,Salaried,Low,Trade finance,Third party,No,None,Verified,No,1.5,Low,Basic due diligence
+C0286,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0287,Company,Medium,Trade finance,Online,No,None,Verified,No,1.75,Medium,Standard due diligence
+C0288,Company,Medium,Savings,Online,No,None,Partly verified,No,1.55,Low,Basic due diligence
+C0289,Company,Low,Trade finance,Online,No,None,Unclear,No,1.75,Medium,Standard due diligence
+C0290,Salaried,Medium,Savings,Third party,No,None,Verified,No,1.4,Low,Basic due diligence
+C0291,Company,Low,Loan,Branch,Yes,None,Verified,No,1.6,High,Enhanced due diligence
+C0292,Trust / SPV,Low,Savings,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0293,Salaried,Low,Loan,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0294,Salaried,High,Savings,Third party,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0295,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
+C0296,Company,Medium,Loan,Branch,Yes,None,Verified,No,1.8,High,Enhanced due diligence
+C0297,Company,High,Savings,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0298,Company,Low,Loan,Branch,No,None,Partly verified,No,1.4,Low,Basic due diligence
+C0299,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0300,Salaried,Medium,Loan,Online,No,None,Partly verified,No,1.55,Low,Basic due diligence
+C0301,Company,Medium,Savings,Online,No,None,Verified,No,1.45,Low,Basic due diligence
+C0302,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0303,Company,Medium,Trade finance,Online,No,None,Verified,No,1.75,Medium,Standard due diligence
+C0304,Salaried,Low,Savings,Branch,No,Serious,Verified,No,1.3,Low,Basic due diligence
+C0305,Company,Low,Trade finance,Online,No,None,Partly verified,No,1.65,Medium,Standard due diligence
+C0306,Salaried,Low,Savings,Online,No,Minor,Verified,No,1.25,Low,Basic due diligence
+C0307,Salaried,Medium,Trade finance,Branch,No,None,Partly verified,No,1.6,Medium,Standard due diligence
+C0308,Trust / SPV,Low,Trade finance,Online,No,Serious,Verified,No,2.0,Medium,Standard due diligence
+C0309,Company,Low,Trade finance,Online,No,Minor,Verified,No,1.7,Medium,Standard due diligence
+C0310,Company,Medium,Savings,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0311,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
+C0312,Company,Low,Trade finance,Online,No,Serious,Partly verified,No,1.95,Medium,Standard due diligence
+C0313,Trust / SPV,Low,Loan,Third party,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0314,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0315,Trust / SPV,Low,Trade finance,Branch,No,Minor,Partly verified,No,1.85,Medium,Standard due diligence
+C0316,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0317,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0318,Salaried,Low,Loan,Online,No,Minor,Verified,No,1.4,Low,Basic due diligence
+C0319,Trust / SPV,Low,Loan,Branch,No,None,Unclear,No,1.65,Medium,Standard due diligence
+C0320,Company,Low,Savings,Third party,No,None,Verified,No,1.35,Low,Basic due diligence
+C0321,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0322,Salaried,Medium,Trade finance,Third party,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0323,Company,Low,Savings,Third party,No,Minor,Partly verified,No,1.6,Medium,Standard due diligence
+C0324,Trust / SPV,Low,Loan,Branch,No,None,Partly verified,No,1.55,Low,Basic due diligence
+C0325,Salaried,Low,Loan,Third party,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0326,Salaried,High,Savings,Branch,No,None,Verified,No,1.4,Low,Basic due diligence
+C0327,Company,Medium,Loan,Third party,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0328,Company,Low,Savings,Third party,Yes,None,Verified,No,1.65,High,Enhanced due diligence
+C0329,Company,Low,Trade finance,Third party,No,None,Partly verified,No,1.75,Medium,Standard due diligence
+C0330,Salaried,Medium,Loan,Third party,No,None,Verified,No,1.55,Low,Basic due diligence
+C0331,Salaried,Low,Loan,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0332,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0333,Salaried,Low,Loan,Third party,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0334,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0335,Company,Low,Loan,Online,No,Serious,Verified,No,1.7,Medium,Standard due diligence
+C0336,Company,Low,Savings,Online,No,Minor,Partly verified,No,1.5,Low,Basic due diligence
+C0337,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0338,Salaried,Medium,Savings,Branch,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0339,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0340,Trust / SPV,Medium,Trade finance,Online,No,None,Verified,No,1.9,Medium,Standard due diligence
+C0341,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
+C0342,Trust / SPV,Low,Savings,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0343,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0344,Salaried,High,Loan,Branch,No,None,Verified,No,1.55,Low,Basic due diligence
+C0345,Company,High,Trade finance,Branch,No,Minor,Partly verified,No,2.1,Medium,Standard due diligence
+C0346,Salaried,Low,Savings,Branch,Yes,None,Verified,No,1.3,High,Enhanced due diligence
+C0347,Trust / SPV,Low,Loan,Branch,Yes,None,Verified,No,1.75,High,Enhanced due diligence
+C0348,Company,Low,Loan,Branch,Yes,None,Verified,No,1.6,High,Enhanced due diligence
+C0349,Company,Medium,Loan,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0350,Company,Low,Savings,Online,No,None,Unclear,No,1.45,Low,Basic due diligence
+C0351,Salaried,Low,Savings,Branch,No,Minor,Partly verified,No,1.25,Low,Basic due diligence
+C0352,Company,Low,Savings,Branch,No,None,Partly verified,No,1.25,Low,Basic due diligence
+C0353,Trust / SPV,Low,Savings,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0354,Salaried,Low,Trade finance,Third party,No,Minor,Verified,No,1.65,Medium,Standard due diligence
+C0355,Company,Medium,Savings,Third party,No,None,Unclear,No,1.75,Medium,Standard due diligence
+C0356,Salaried,High,Trade finance,Branch,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0357,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0358,Trust / SPV,Low,Loan,Branch,No,None,Verified,No,1.45,Low,Basic due diligence
+C0359,Salaried,Low,Savings,Third party,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0360,Trust / SPV,Medium,Savings,Online,No,Minor,Verified,No,1.75,Medium,Standard due diligence
+C0361,Salaried,Low,Savings,Third party,No,None,Unclear,No,1.4,Low,Basic due diligence
+C0362,Company,High,Trade finance,Branch,No,None,Partly verified,No,1.95,Medium,Standard due diligence
+C0363,Salaried,High,Savings,Third party,No,None,Partly verified,No,1.7,Medium,Standard due diligence
+C0364,Salaried,Medium,Trade finance,Online,No,None,Partly verified,No,1.7,Medium,Standard due diligence
+C0365,Company,Medium,Savings,Third party,No,None,Verified,No,1.55,Low,Basic due diligence
+C0366,Salaried,Low,Savings,Online,No,Minor,Verified,No,1.25,Low,Basic due diligence
+C0367,Company,High,Trade finance,Branch,No,None,Unclear,No,2.05,Medium,Standard due diligence
+C0368,Company,High,Trade finance,Branch,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0369,Salaried,Low,Trade finance,Online,Yes,None,Verified,No,1.7,High,Enhanced due diligence
+C0370,Company,High,Loan,Branch,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0371,Salaried,Medium,Trade finance,Third party,No,Serious,Unclear,No,2.2,High,Enhanced due diligence
+C0372,Company,High,Trade finance,Branch,No,Serious,Verified,No,2.15,Medium,Standard due diligence
+C0373,Salaried,High,Savings,Third party,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0374,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0375,Company,High,Trade finance,Online,No,None,Verified,No,1.95,Medium,Standard due diligence
+C0376,Trust / SPV,Medium,Loan,Branch,No,Minor,Verified,No,1.8,Medium,Standard due diligence
+C0377,Trust / SPV,Low,Savings,Branch,No,None,Unclear,No,1.5,Low,Basic due diligence
+C0378,Company,Medium,Savings,Branch,No,None,Unclear,No,1.55,Low,Basic due diligence
+C0379,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0380,Salaried,Low,Loan,Third party,No,None,Verified,No,1.35,Low,Basic due diligence
+C0381,Company,Medium,Savings,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0382,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0383,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0384,Company,Low,Savings,Online,Yes,None,Verified,No,1.55,High,Enhanced due diligence
+C0385,Company,Low,Loan,Third party,No,Minor,Verified,No,1.65,Medium,Standard due diligence
+C0386,Trust / SPV,Medium,Loan,Third party,No,None,Verified,No,1.85,Medium,Standard due diligence
+C0387,Company,Low,Trade finance,Third party,No,None,Verified,No,1.65,Medium,Standard due diligence
+C0388,Salaried,High,Loan,Third party,No,Minor,Unclear,No,2.1,Medium,Standard due diligence
+C0389,Salaried,Low,Savings,Branch,No,Minor,Partly verified,No,1.25,Low,Basic due diligence
+C0390,Salaried,Low,Savings,Branch,No,Minor,Unclear,No,1.35,Low,Basic due diligence
+C0391,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0392,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0393,Salaried,Low,Loan,Third party,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0394,Salaried,Low,Loan,Branch,No,None,Unclear,No,1.35,Low,Basic due diligence
+C0395,Company,Low,Savings,Online,No,None,Partly verified,No,1.35,Low,Basic due diligence
+C0396,Company,High,Trade finance,Online,No,None,Verified,No,1.95,Medium,Standard due diligence
+C0397,Trust / SPV,High,Savings,Branch,No,Minor,Verified,No,1.85,Medium,Standard due diligence
+C0398,Trust / SPV,Medium,Savings,Third party,No,None,Verified,No,1.7,Medium,Standard due diligence
+C0399,Salaried,Medium,Savings,Third party,No,None,Verified,No,1.4,Low,Basic due diligence
+C0400,Company,Medium,Savings,Branch,No,None,Unclear,No,1.55,Low,Basic due diligence
+C0401,Company,Medium,Savings,Branch,No,Minor,Partly verified,No,1.6,Medium,Standard due diligence
+C0402,Trust / SPV,Medium,Loan,Branch,No,Minor,Verified,No,1.8,Medium,Standard due diligence
+C0403,Company,Low,Savings,Branch,No,None,Partly verified,No,1.25,Low,Basic due diligence
+C0404,Salaried,Low,Loan,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0405,Salaried,Low,Savings,Third party,No,Minor,Verified,No,1.35,Low,Basic due diligence
+C0406,Trust / SPV,Low,Savings,Online,No,Minor,Partly verified,No,1.65,Medium,Standard due diligence
+C0407,Company,Medium,Loan,Online,Yes,None,Verified,No,1.9,High,Enhanced due diligence
+C0408,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0409,Trust / SPV,Medium,Loan,Third party,No,Minor,Verified,No,2.0,Medium,Standard due diligence
+C0410,Salaried,Low,Trade finance,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0411,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0412,Salaried,High,Loan,Third party,No,Minor,Verified,No,1.9,Medium,Standard due diligence
+C0413,Salaried,Low,Savings,Third party,No,None,Verified,No,1.2,Low,Basic due diligence
+C0414,Trust / SPV,Low,Savings,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0415,Company,Low,Savings,Online,No,Minor,Verified,No,1.4,Low,Basic due diligence
+C0416,Salaried,Medium,Loan,Branch,Yes,None,Verified,No,1.65,High,Enhanced due diligence
+C0417,Salaried,Low,Savings,Third party,No,None,Verified,No,1.2,Low,Basic due diligence
+C0418,Company,Low,Savings,Branch,No,None,Partly verified,No,1.25,Low,Basic due diligence
+C0419,Salaried,Medium,Loan,Branch,No,Serious,Verified,No,1.65,Medium,Standard due diligence
+C0420,Salaried,Low,Trade finance,Third party,No,None,Partly verified,No,1.6,Medium,Standard due diligence
+C0421,Company,Medium,Savings,Branch,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0422,Salaried,Low,Trade finance,Online,No,None,Partly verified,No,1.5,Low,Basic due diligence
+C0423,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0424,Company,Low,Loan,Branch,No,None,Partly verified,No,1.4,Low,Basic due diligence
+C0425,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0426,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0427,Trust / SPV,Medium,Loan,Branch,No,None,Partly verified,No,1.75,Medium,Standard due diligence
+C0428,Salaried,Low,Trade finance,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0429,Salaried,Medium,Savings,Online,No,Minor,Verified,No,1.45,Low,Basic due diligence
+C0430,Company,Low,Savings,Branch,No,Minor,Verified,No,1.3,Low,Basic due diligence
+C0431,Salaried,Low,Trade finance,Branch,No,Minor,Partly verified,No,1.55,Low,Basic due diligence
+C0432,Company,Low,Loan,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0433,Company,Medium,Savings,Branch,No,None,Partly verified,No,1.45,Low,Basic due diligence
+C0434,Trust / SPV,Low,Trade finance,Branch,No,None,Verified,No,1.6,Medium,Standard due diligence
+C0435,Company,Medium,Loan,Online,No,Serious,Partly verified,No,2.0,Medium,Standard due diligence
+C0436,Salaried,Medium,Savings,Online,No,None,Partly verified,No,1.4,Low,Basic due diligence
+C0437,Company,Medium,Trade finance,Branch,No,None,Partly verified,No,1.75,Medium,Standard due diligence
+C0438,Trust / SPV,Low,Savings,Branch,Yes,None,Verified,No,1.6,High,Enhanced due diligence
+C0439,Salaried,Low,Savings,Third party,No,Minor,Verified,No,1.35,Low,Basic due diligence
+C0440,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0441,Company,Low,Loan,Branch,No,Serious,Verified,No,1.6,Medium,Standard due diligence
+C0442,Salaried,Low,Loan,Online,No,None,Partly verified,No,1.35,Low,Basic due diligence
+C0443,Company,Low,Savings,Third party,Yes,None,Verified,No,1.65,High,Enhanced due diligence
+C0444,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0445,Trust / SPV,Low,Savings,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0446,Company,Medium,Loan,Online,No,Serious,Verified,No,1.9,Medium,Standard due diligence
+C0447,Salaried,Low,Trade finance,Third party,No,None,Unclear,No,1.7,Medium,Standard due diligence
+C0448,Company,Medium,Savings,Branch,No,Minor,Verified,No,1.5,Low,Basic due diligence
+C0449,Trust / SPV,High,Loan,Branch,Yes,Serious,Verified,No,2.45,High,Enhanced due diligence
+C0450,Salaried,Medium,Loan,Branch,No,Minor,Partly verified,No,1.6,Medium,Standard due diligence
+C0451,Company,Low,Loan,Branch,No,None,Unclear,No,1.5,Low,Basic due diligence
+C0452,Trust / SPV,Low,Loan,Branch,No,None,Verified,No,1.45,Low,Basic due diligence
+C0453,Company,Low,Loan,Third party,No,Minor,Partly verified,No,1.75,Medium,Standard due diligence
+C0454,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0455,Company,Medium,Savings,Online,No,Minor,Verified,No,1.6,Medium,Standard due diligence
+C0456,Company,High,Loan,Online,No,Minor,Partly verified,No,2.05,Medium,Standard due diligence
+C0457,Company,High,Savings,Third party,Yes,None,Verified,No,2.05,High,Enhanced due diligence
+C0458,Salaried,Medium,Loan,Third party,No,Minor,Partly verified,No,1.8,Medium,Standard due diligence
+C0459,Company,Low,Loan,Online,Yes,None,Verified,No,1.7,High,Enhanced due diligence
+C0460,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0461,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0462,Company,Medium,Savings,Online,No,Minor,Verified,No,1.6,Medium,Standard due diligence
+C0463,Salaried,Low,Loan,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0464,Salaried,Low,Savings,Online,No,Serious,Partly verified,No,1.5,Low,Basic due diligence
+C0465,Salaried,Medium,Savings,Third party,No,None,Unclear,No,1.6,Medium,Standard due diligence
+C0466,Salaried,High,Trade finance,Branch,No,None,Unclear,No,1.9,Medium,Standard due diligence
+C0467,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0468,Salaried,High,Loan,Branch,No,None,Partly verified,No,1.65,Medium,Standard due diligence
+C0469,Salaried,Low,Loan,Online,Yes,Minor,Verified,No,1.7,High,Enhanced due diligence
+C0470,Company,Low,Savings,Branch,No,None,Partly verified,No,1.25,Low,Basic due diligence
+C0471,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0472,Salaried,Medium,Loan,Online,No,None,Verified,No,1.45,Low,Basic due diligence
+C0473,Salaried,Medium,Savings,Branch,No,None,Verified,No,1.2,Low,Basic due diligence
+C0474,Salaried,Low,Savings,Branch,No,None,Unclear,No,1.2,Low,Basic due diligence
+C0475,Company,High,Loan,Online,No,Serious,Verified,No,2.1,Medium,Standard due diligence
+C0476,Salaried,Low,Loan,Online,No,None,Partly verified,No,1.35,Low,Basic due diligence
+C0477,Salaried,Low,Loan,Online,No,None,Partly verified,No,1.35,Low,Basic due diligence
+C0478,Salaried,Medium,Trade finance,Third party,No,Serious,Verified,No,2.0,Medium,Standard due diligence
+C0479,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0480,Salaried,Medium,Trade finance,Branch,No,None,Verified,No,1.5,Low,Basic due diligence
+C0481,Company,Low,Savings,Branch,No,None,Verified,No,1.15,Low,Basic due diligence
+C0482,Salaried,Medium,Savings,Online,No,None,Verified,No,1.3,Low,Basic due diligence
+C0483,Company,Low,Loan,Third party,No,None,Verified,No,1.5,Low,Basic due diligence
+C0484,Trust / SPV,Low,Savings,Branch,No,None,Verified,No,1.3,Low,Basic due diligence
+C0485,Company,High,Loan,Online,Yes,None,Partly verified,No,2.2,High,Enhanced due diligence
+C0486,Salaried,Medium,Loan,Branch,No,None,Verified,No,1.35,Low,Basic due diligence
+C0487,Company,Medium,Trade finance,Online,No,None,Verified,No,1.75,Medium,Standard due diligence
+C0488,Trust / SPV,Medium,Trade finance,Online,No,None,Verified,No,1.9,Medium,Standard due diligence
+C0489,Salaried,Low,Savings,Branch,No,None,Verified,No,1.0,Low,Basic due diligence
+C0490,Salaried,High,Savings,Online,No,Minor,Partly verified,No,1.75,Medium,Standard due diligence
+C0491,Salaried,Low,Loan,Branch,No,Minor,Verified,No,1.3,Low,Basic due diligence
+C0492,Trust / SPV,Low,Savings,Third party,No,None,Verified,No,1.5,Low,Basic due diligence
+C0493,Salaried,Low,Savings,Online,No,None,Verified,No,1.1,Low,Basic due diligence
+C0494,Salaried,Low,Trade finance,Online,No,None,Verified,No,1.4,Low,Basic due diligence
+C0495,Company,Low,Savings,Online,No,None,Verified,No,1.25,Low,Basic due diligence
+C0496,Salaried,Low,Savings,Third party,No,None,Verified,No,1.2,Low,Basic due diligence
+C0497,Company,Low,Savings,Branch,Yes,Minor,Verified,No,1.6,High,Enhanced due diligence
+C0498,Company,Medium,Trade finance,Branch,No,None,Partly verified,No,1.75,Medium,Standard due diligence
+C0499,Salaried,Medium,Savings,Branch,No,None,Partly verified,No,1.3,Low,Basic due diligence
+C0500,Salaried,Low,Savings,Online,No,None,Partly verified,No,1.2,Low,Basic due diligence
